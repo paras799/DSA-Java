@@ -9,7 +9,7 @@ public class HorRevFlipTriagle {
         int n = sc.nextInt();
 
      for (int i=1;i<=n;i++){
-         for(int j=5;j>=i;j--){
+         for(int j=n;j>=i;j--){
              System.out.print(j +" ");
          }
          System.out.println();
